@@ -25,13 +25,13 @@ Determine the re-spin jdk-17.0.8.1-ga build tag, ie. **jdk-17.0.8.1+1**
 
 `cd jdk17u`
 
-`git checkout -b release_jdk-17.0.8.1 jdk-17.0.8+7_adopt`
+`git checkout -b release_jdk17.0.8.1 jdk-17.0.8+7_adopt`
 
-`git merge -m"Merging jdk-17.0.8.1+1 into release_jdk-17.0.8.1" jdk-17.0.8.1+1`
+`git merge -m"Merging jdk-17.0.8.1+1 into release_jdk17.0.8.1" jdk-17.0.8.1+1`
 
-`git tag -a "jdk-17.0.8.1+1_adopt" -m "Merged jdk-17.0.8.1+1 into release_jdk-17.0.8.1"`
+`git tag -a "jdk-17.0.8.1+1_adopt" -m "Merged jdk-17.0.8.1+1 into release_jdk17.0.8.1"`
 
-`git push --tags origin release_jdk-17.0.8.1`
+`git push --tags origin release_jdk17.0.8.1`
 
 
 
