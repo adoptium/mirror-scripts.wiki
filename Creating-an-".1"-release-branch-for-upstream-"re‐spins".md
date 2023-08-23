@@ -11,7 +11,27 @@ Adoptium Release builds build from these "_adopt" tags, ie.the latest upstream b
 ## **Problem:** When a subsequent non-chronological upstream ".1" "re-spin" occurs, no _adopt tag for is created, as it is not chronoglically created from the upstream HEAD, but from the GA tag that is being "re-spinned".
 
 ### Resolution
-To resolve this we need to create a new Adoptium mirror "release_<respin version>" branch, which is a branch from the upstream re-spin tag.
+To resolve this we need to create a new Adoptium mirror "release_<respin version>" branch, which is a branch from the original GA _adopt tag with the upstream re-spin tag merged into it, and then subequently tagged with a new _adopt tag.
+
+**Example: Say jdk-17.0.8-ga is being "re-spinned" as a new release jdk-17.0.8.1-ga**
+
+Determine the jdk-17.0.8-ga "_adopt" build tag, ie. **jdk-17.0.8+7_adopt**
+
+Determine the re-spin jdk-17.0.8.1-ga build tag, ie. **jdk-17.0.8.1+1**
+
+`git clone git@github.com:adoptium/jdk17u.git`
+
+`cd jdk17u`
+
+`git checkout -b release_jdk-17.0.8.1 jdk-17.0.8+7_adopt`
+
+`git merge -m"Merging jdk-17.0.8.1+1 into release_jdk-17.0.8.1" jdk-17.0.8.1+1`
+
+`git push --tags origin release_jdk-17.0.8.1`
+
+
+
+
 
 
 
