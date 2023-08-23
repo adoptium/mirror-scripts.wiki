@@ -29,6 +29,8 @@ Determine the re-spin jdk-17.0.8.1-ga build tag, ie. **jdk-17.0.8.1+1**
 
 `git merge -m"Merging jdk-17.0.8.1+1 into release_jdk-17.0.8.1" jdk-17.0.8.1+1`
 
+`git tag -a "jdk-17.0.8.1+1_adopt" -m "Merged jdk-17.0.8.1+1 into release"`
+
 `git push --tags origin release_jdk-17.0.8.1`
 
 
