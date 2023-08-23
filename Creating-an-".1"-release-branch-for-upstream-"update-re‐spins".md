@@ -13,6 +13,8 @@ Adoptium Release builds build from these "_adopt" tags, ie.the latest upstream b
 ### Resolution
 To resolve this we need to create a new Adoptium mirror "release_<respin version>" branch, which is a branch from the original GA _adopt tag with the upstream re-spin tag merged into it, and then subequently tagged with a new _adopt tag.
 
+**Note: To perform these changes you will require "write" access to the Adoptium mirror to push the new branch.**
+
 **Example: Say jdk-17.0.8-ga is being "re-spinned" as a new release jdk-17.0.8.1-ga**
 
 Determine the jdk-17.0.8-ga "_adopt" build tag, ie. **jdk-17.0.8+7_adopt**
