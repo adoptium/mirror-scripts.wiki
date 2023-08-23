@@ -8,7 +8,7 @@ The "release" branch is the merge of the upstream "build tags" in chronological 
 
 Adoptium Release builds build from these "_adopt" tags, ie.the latest upstream build tag merged with "Adoptium patches".
 
-## **Problem:** When a subsequent non-chronological upstream ".1" "update re-spin" occurs, no _adopt tag for is created, as it is not chronoglically created from the upstream HEAD, but from the GA tag that is being "re-spinned".
+## **Problem:** When a subsequent non-chronological upstream ".1" "update re-spin" occurs, no _adopt tag for this is created, as it is not chronoglically created from the upstream HEAD, but from the GA tag that is being "re-spinned".
 
 ### Resolution
 To resolve this we need to create a new Adoptium mirror "release_<respin version>" branch, which is a branch from the original GA _adopt tag with the upstream re-spin tag merged into it, and then subequently tagged with a new _adopt tag.
