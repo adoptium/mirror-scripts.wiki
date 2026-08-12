@@ -22,7 +22,7 @@ git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(
 
 ### Assuming the "+0" branch point tag and new upstream <update release> branch branches from the "+0" commit, and it matches an existing "_adopt" mirror tag
 
-Branch the "+0" branch point "_adopt" release mirror tag, to a new branch called "release_<update version>", then merge the upstream update release branch build tag into this new mirror branch and tag with "_adopt". As follows as an example:
+Branch the "+0" branch point "\_adopt" release mirror tag, to a new branch called "release_<update version>", then merge the upstream update release branch build tag into this new mirror branch and tag with "_adopt". As follows as an example:
 
 **Note: To perform these changes you will require "write" access to the Adoptium mirror to push the new branch.**
 
