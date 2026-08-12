@@ -30,6 +30,8 @@ Branch the "+0" branch point "\_adopt" release mirror tag, to a new branch calle
 
 Determine the matching "_adopt" mirror tag for the previous jdk-17.0.20-ga release, ie."jdk-17.0.20+8_adopt"
 
+**Important:** Check the Adoptium mirror jobs are all "green", and resolve if not : https://ci.adoptium.net/view/git-mirrors/job/git-mirrors/job/adoptium/
+
 ```
 git clone git@github.com:adoptium/jdk17u.git
 cd jdk17u
